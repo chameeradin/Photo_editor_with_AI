@@ -1,0 +1,6 @@
+{
+  "name": "Wave Photo",
+  "description": "Professional lightweight Android photo editor with 20 filters, full adjustment suite, camera capture, collage maker, and Gemini AI photo editing. Powered by Waves IT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
